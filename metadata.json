@@ -1,0 +1,5 @@
+{
+  "name": "HydroWear",
+  "description": "A battery-optimized, Wear OS focused hydration tracking app with smart reminders and sip counting.",
+  "requestFramePermissions": []
+}
